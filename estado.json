@@ -1,14 +1,14 @@
 {
   "v": 1,
-  "actualizado": "2026-11-30T15:39:40.909Z",
+  "actualizado": "2026-12-07T15:36:32.351Z",
   "tiendas": {
     "mercadona": {
       "ok": true,
-      "ultimo_ok": "2026-11-30T15:39:40.909Z"
+      "ultimo_ok": "2026-12-07T15:36:32.351Z"
     },
     "consum": {
       "ok": true,
-      "ultimo_ok": "2026-11-30T15:39:40.909Z"
+      "ultimo_ok": "2026-12-07T15:36:32.351Z"
     }
   }
 }
