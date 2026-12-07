@@ -32,3 +32,7 @@ npm run mercadona   # o consum / todo
 
 - **Eroski es un catálogo fijo** (14/11/2026 aprox., ~13.500 productos de alimentación; precios generales de su web, sin código postal). Se bajó a mano recorriendo las categorías de su web con pausas; las fotos van como `eroski:<código>` (`https://supermercado.eroski.es/images/<código>.jpg`).
 - **Alcampo es un catálogo fijo** (precios de referencia del 14/11/2026, ~46.000 productos). Su web bloquea las descargas automáticas (AWS WAF con captcha), así que no se actualiza solo. Para refrescarlo hay que bajarlo a mano desde un navegador y regenerar `alcampo.json`. En el JSON, `"fijo": true` evita el aviso de "precios desactualizados" en la app, y la foto va sin el prefijo común `37ea0506-72ec-4543-93c8-a77bb916ec12/`.
+
+## Actualizaciones de la app
+
+`app/` contiene la web compilada de CestaMixta y `version.json`. La app la comprueba al arrancar y se actualiza sola. Se publica con `herramientas/publicar_app.py`.
